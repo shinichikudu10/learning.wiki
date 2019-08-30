@@ -1,9 +1,9 @@
 Lambda Expression
 ## Functional Interfaces
-    1.1 What is functional Interface?:
+    1. What is functional Interface?:
     - Kind of Interface but only 1 abstract method;
 
-    1.2 How to use:
+    2. How to use:
 
     Ex1: Correctly
      ```
